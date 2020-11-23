@@ -5,7 +5,7 @@
 First things first, start by downloading the installer from the [official page](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads), we recommend using version 13.1
 
 After downloading, click and run the installer using the default options. 
-* Remember to choose a password for the postgres user when prompted this can be whatever you like as long as you don't forget it! In the raspberry pi for simplicity sake the superuser password is "postgres".. 
+* Remember to choose "postgres" as the password 
 * Choose "Portuguese, Portugal" as the locale because of timestamps and encoding
 
 ### Accessing the postgreSQL server
