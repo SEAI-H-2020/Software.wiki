@@ -14,6 +14,12 @@ After running the installer you should now have pgAdmin4 installed. Search in th
 * Host: localhost
 * Port: 5432
 
+To ensure the correct authentication method, add/change the following line in the pg_hba.conf file (located in Program Files\PostgreSQL\x\data)
+
+host    all             all             all                 md5
+
+Then, restart the PostgreSQL service (accessible in Windows Services Manager - run services.msc)
+
 ### Importing the database
 
 Work in Progress - we should make a SQL script to create the database and tables according to the class diagram and relational model.
