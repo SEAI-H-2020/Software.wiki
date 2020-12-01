@@ -18,7 +18,7 @@ After running the installer you should now have pgAdmin4 installed. Search in th
 
 To ensure the correct authentication method, add/change the following line in the pg_hba.conf file (located in Program Files\PostgreSQL\x\data)
 
-host    all             all             all                 md5
+`host    all             all             all                 md5`
 
 Then, restart the PostgreSQL service (accessible in Windows Services Manager - run services.msc)
 
