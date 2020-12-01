@@ -14,6 +14,8 @@ After running the installer you should now have pgAdmin4 installed. Search in th
 * Host: localhost
 * Port: 5432
 
+### Authentication method
+
 To ensure the correct authentication method, add/change the following line in the pg_hba.conf file (located in Program Files\PostgreSQL\x\data)
 
 host    all             all             all                 md5
