@@ -27,6 +27,8 @@ Then, restart the PostgreSQL service (accessible in Windows Services Manager - r
 Work in Progress - we should make a SQL script to create the database and tables according to the class diagram and relational model.
 For now you will have to create the database and tables (depending on what you want to do) using pgadmin or the command line tools.
 
+Open pgadmin and run the query tool (Alt + Shift + Q). Copy the SQL code from 'db/DBCreationScript.sql' and execute the query (F5).
+
 ## Backend Server
 
 ### Installation 
