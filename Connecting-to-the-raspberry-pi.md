@@ -4,6 +4,5 @@ To connect to the database just create a new server on pgAdmin with the followin
 * Host: smartsensorbox.ddns.net
 * Port: 5432
 * Username: postgres
-* Password: postgres
 
 If you need to change configurations on the pi ask on slack and we'll give you access through SSH
